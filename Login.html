@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loginpage</title>
+    <link  type="text/css"  rel="stylesheet" href="../css/Login.css"></link>
+</head>
+<body>
+    <div class="container">
+        <div class="left-panel" id="left-panel">
+            <img src="../KLUimages/Logo1.png" alt="KLJobPortal">
+            <div class="color-picker">
+              <div class="color-btn" style="background-color:#27ad1d" onclick="Nagasri('#27ad1d')"></div>
+               <div class="color-btn" style="background-color: #a91fb9" onclick="Nagasri('#a91fb9')"></div>
+                <div class="color-btn" style="background-color: #2a448c" onclick="Nagasri('#2a448c')"></div>
+            </div>
+        </div>
+            <div class="right-panel">
+                       <input type="text" placeholder="Enter your username">
+                                <input type=" text" placeholder="Enter your password">
+                                        <button id="button">Login</button>
+            </div>
+        </div>
+         <script>
+            function Nagasri(color)
+            {
+                document.getElementById('left-panel').style.backgroundColor=color;
+                document.getElementById('button').style.backgroundColor=color;
+            }
+         </script>
+</body>
+</html> 
